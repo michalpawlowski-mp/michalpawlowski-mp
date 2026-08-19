@@ -36,26 +36,14 @@
 
 | Projekt | Opis | Technologie |
 |---|---|---|
-| **[CloneTube](https://github.com/michalpawlowski-mp)** | Aplikacja typu YouTube clone, dane z YouTube API v3 | Next.js, React, TypeScript, Tailwind CSS |
-| **[ShoesShop](https://github.com/michalpawlowski-mp)** | Sklep UI z filtrowaniem produktów i koszykiem | Vite, React, TypeScript, Styled Components |
-| **[e-Kantor](https://github.com/michalpawlowski-mp)** | Przelicznik i podgląd kursów walut, dane z API NBP | Next.js, TypeScript |
-| **FoodExplorer** | Przeglądarka przepisów z wyszukiwarką i podglądem dania | Vite, React, TypeScript, Tailwind v4, TheMealDB API |
-| **Translator App** | Tłumacz z auto-tłumaczeniem (debounce) i dostępnością | React, TypeScript, Vite |
+| **[CloneTube](https://clone-tube-ecru.vercel.app)** | Aplikacja typu YouTube clone, dane z YouTube API v3 | Next.js, React, TypeScript, Tailwind CSS |
+| **[ShoesShop](https://michalpawlowski-mp.github.io/ShoesShop/)** | Sklep UI z filtrowaniem produktów i koszykiem | Vite, React, TypeScript, Styled Components |
+| **[e-Kantor](https://e-kantor.vercel.app/)** | Przelicznik i podgląd kursów walut, dane z API NBP | Next.js, TypeScript |
+| **[FoodExplorer](https://food-explorer-mpdev.vercel.app/)** | Przeglądarka przepisów z wyszukiwarką i podglądem dania | Vite, React, TypeScript, Tailwind v4, TheMealDB API |
+| **[Translator App](https://translator-app-mpdev.vercel.app/)** | Tłumacz z auto-tłumaczeniem (debounce) i dostępnością | React, TypeScript, Vite |
 | **[Strona Portfolio](https://michalpawlowski.pl/)** | Osobiste portfolio prezentujące projekty i umiejętności | Vite, React, Tailwind CSS |
 
 *Więcej projektów (m.in. weather app, keyboard/mouse tester, drawing app) — na moim [GitHubie](https://github.com/michalpawlowski-mp).*
-
----
-
-### 📈 Statystyki GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=michalpawlowski-mp&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=michalpawlowski-mp&hide_border=true" alt="GitHub streak" height="165"/>
-</p>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=michalpawlowski-mp&layout=compact&hide_border=true" alt="Top languages" height="165"/>
-</p>
 
 ---
 
